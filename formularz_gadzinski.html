@@ -6,9 +6,122 @@
              <title>    Formularz-gadzinski   </title> 
      </head> 
           <body bgcolor="silver">
- Tutaj będzie formularz<br>
+<center><h1>Formularz zgłoszenia do drużyny kucharskiej</h1></center>
 
-<IMG SRC="formularz.jpg" ALIGN=left BORDER=0 WIDTH=700 HEIGHT=850 ALT="grafika"><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<table>
+    <tr height="90" valign="top">
+        <td width="330">
+            <input type="text" name="imie" size="30"><br>
+            <b>Imię</b>
+        </td>
+        <td width="330">
+            <input type="text" name="drugie_imie" size="30" value="Brak"><br>
+            <b>Drugie imię</b>
+        </td>
+        <td width="340">
+            <input type="text" name="nazwisko" size="30"><br>
+            <b>Nazwisko</b>
+        </td>
+    </tr>
+    <tr valign="top">
+        <td colspan="2">
+            <b>Kuchnia, która Cię interesuje:</b><br><br>
+            <input type="checkbox" name="kuchnia" value="wloska"> Kuchnia włoska<br><br>
+            <input type="checkbox" name="kuchnia" value="francuska"> Kuchnia francuska<br><br>
+            <input type="checkbox" name="kuchnia" value="azjatycka"> Kuchnia azjatycka<br><br>
+            <input type="checkbox" name="kuchnia" value="meksykanska"> Kuchnia meksykańska<br><br>
+            <input type="checkbox" name="kuchnia" value="polska"> Kuchnia polska
+        </td>
+        <td>
+            <b>Gdzie mieszkasz?</b><br><br>
+            <input type="checkbox" name="miejsce" value="europa" checked> Europa<br><br>
+            <input type="checkbox" name="miejsce" value="azja"> Azja<br><br>
+            <input type="checkbox" name="miejsce" value="ameryka"> Ameryka Północna i Południowa<br><br>
+            <input type="checkbox" name="miejsce" value="afryka"> Afryka, Australia, Oceania
+        </td>
+    </tr>
+    <tr valign="top">
+        <td colspan="2">
+            <b>Masz doświadczenie w gastronomii?</b><br><br>
+            <input type="checkbox" name="doswiadczenie" value="tak"> TAK<br><br>
+            <input type="checkbox" name="doswiadczenie" value="tak_nie_prof" checked> TAK, ale nie w profesjonalnej kuchni<br><br>
+            <input type="checkbox" name="doswiadczenie" value="nie"> Nie
+        </td>
+        <td>
+            <b>Które z tych stron znasz?</b><br><br>
+            <input type="radio" name="strony" value="aniagotuje"> aniagotuje.pl<br><br>
+            <input type="radio" name="strony" value="cookpad"> cookpad.com<br><br>
+            <input type="radio" name="strony" value="kwestiasmaku"> kwestiasmaku.com
+        </td>
+    </tr>
+    <tr valign="top">
+        <td colspan="3">
+            <b>Posiadam sprzęt:</b><br><br>
+            <input type="radio" name="sprzet" value="robot"> Robot wielofunkcyjny &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="sprzet" value="noze"> Zestaw noży szefa &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="sprzet" value="airfryer"> Air Fryer &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="sprzet" value="wok"> Wok
+        </td>
+    </tr>
+    <tr valign="top">
+        <td colspan="3">
+            <b>Twoje zainteresowania:</b><br><br>
+            <input type="radio" name="zainteresowania" value="muzyka"> Muzyka &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="zainteresowania" value="rysowanie"> Rysowanie &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="zainteresowania" value="filmy"> Filmy &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="zainteresowania" value="sport"> Sport &nbsp;&nbsp;&nbsp;
+            <input type="radio" name="zainteresowania" value="ksiazki"> Książki
+        </td>
+    </tr>
+    <tr valign="top" height="110">
+        <td colspan="2">
+            <b>Poziom Twoich umiejętności kulinarnych:</b><br><br>
+            <select name="poziom">
+                <option value="poczatkujacy" selected>Początkujący</option>
+                <option value="sredni">Średnio zaawansowany</option>
+                <option value="zaawansowany">Zaawansowany</option>
+                <option value="profesjonalista">Profesjonalista</option>
+            </select>
+        </td>
+        <td>
+            <b>Jak oceniasz swoją kuchnię pod względem wyposażenia?</b><br><br>
+            <select name="wyposazenie">
+                <option value="rewelacyjne" selected>Rewelacyjne</option>
+                <option value="bardzo_dobre">Bardzo dobre</option>
+                <option value="dobre">Dobre</option>
+                <option value="przecietne">Przeciętne</option>
+                <option value="slabe">Słabe</option>
+            </select>
+        </td>
+    </tr>
+    <tr valign="top">
+        <td colspan="2">
+            <b>Dlaczego uważasz, że właśnie Ciebie powinniśmy przyjąć?</b><br><br>
+            <textarea name="uzasadnienie" rows="10" cols="55"></textarea>
+        </td>
+        <td>
+            <b>Hasło do formularza:</b><br><br>
+            <input type="password" name="haslo" size="30"><br><br><br>
+            <button type="button" onclick="alert('Kopia formularza zostanie wysłana na Twój e-mail.')">Wyślij kopię formularza na moje e-mail</button><br><br>
+            <button type="button" onclick="alert('Plik dotyczący zgłoszenia zostanie wysłany.')">Wyślij mi plik dotyczący zgłoszenia</button><br><br>
+            <button type="button" onclick="alert('Potwierdzenie zostanie wysłane na Twój e-mail.')">Wyślij potwierdzenie na mój e-mail</button>
+        </td>
+    </tr>
+
+
+    <tr height="80" valign="middle">
+        <td colspan="2">
+            <input type="reset" value="RESET">
+        </td>
+        <td>
+            <input type="submit" value="SUBMIT">
+        </td>
+    </tr>
+
+</table>
+
+</form>
 
 <A HREF="index.html">Wróć </A>  <br>
 
